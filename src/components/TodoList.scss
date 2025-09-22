@@ -1,0 +1,63 @@
+#todoList {
+  padding: 40px 0;
+  font-family: "Inter", sans-serif;
+
+  .container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  // Форма (add/edit)
+  form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+
+    input {
+      flex: 1;
+      padding: 10px 14px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 14px;
+      outline: none;
+      transition: border 0.2s ease;
+
+      &:focus {
+        border-color: #007bff;
+      }
+    }
+
+    button {
+      padding: 10px 16px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: background 0.2s ease, opacity 0.2s ease;
+
+      &[type="submit"] {
+        background: #007bff;
+        color: #fff;
+
+        &:hover {
+          background: #0056b3;
+        }
+
+        &:disabled {
+          background: #007bff;
+          opacity: 0.6;
+          cursor: not-allowed;
+        }
+      }
+
+      &[type="button"] {
+        background: #f0f0f0;
+
+        &:hover {
+          background: #e0e0e0;
+        }
+      }
+    }
+  }
+}

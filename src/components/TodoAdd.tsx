@@ -31,7 +31,11 @@ const TodoAdd = () => {
       <div className="container">
         <div className="todList">
           <form onSubmit={handleSubmit(addTodo)}>
-            <input type="text" {...register("title", { required: true })} />
+            <input
+              placeholder="Имя..."
+              type="text"
+              {...register("title", { required: true })}
+            />
 
             {isSubmitting ? (
               <button disabled type="button">
